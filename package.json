@@ -1,0 +1,13 @@
+{
+  "name": "ai-2040-ua-translation",
+  "version": "1.0.0",
+  "description": "Localization pipeline for the AI 2040: Plan A interactive document — Ukrainian site mirror, PDF and narration",
+  "license": "MIT",
+  "author": "Oleksandr Serbinov <alex.serbinov.dci@gmail.com>",
+  "scripts": {
+    "serve": "node site/serve.js 8642"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}

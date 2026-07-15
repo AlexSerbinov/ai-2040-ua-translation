@@ -1,0 +1,11 @@
+.env
+node_modules/
+work/
+output/
+source/
+*.pcm
+*.wav
+*.mp3
+*.pdf
+uk-dict.json
+.DS_Store
